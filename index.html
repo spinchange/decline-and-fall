@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Decline and Fall of the Roman Empire — Edward Gibbon</title>
+<style>
+
+/* Index-specific styles */
+body {
+  max-width: 860px;
+  background: #1a1208;
+  color: #e8dcc8;
+  font-family: Georgia, serif;
+  margin: 0 auto;
+  padding: 0;
+}
+
+/* ── Masthead ── */
+.masthead {
+  text-align: center;
+  padding: 4rem 2rem 2rem;
+  background: linear-gradient(to bottom, #0e0a04, #1a1208);
+}
+.masthead h1 {
+  font-size: clamp(1.4rem, 4vw, 2.4rem);
+  font-weight: normal;
+  letter-spacing: .06em;
+  color: #e8dcc8;
+  line-height: 1.3;
+  margin-bottom: .5rem;
+}
+.masthead .author {
+  font-size: .95rem;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: #a09070;
+  margin-bottom: .25rem;
+}
+.masthead .dates {
+  font-size: .8rem;
+  color: #6a5a40;
+  letter-spacing: .1em;
+}
+
+/* ── Shelf ── */
+.shelf-wrap {
+  padding: 2rem 1rem 0;
+  background: linear-gradient(to bottom, #1a1208, #0e0c08);
+}
+.shelf {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: clamp(4px, 1.5vw, 16px);
+  padding: 0 1rem;
+}
+.shelf::after {
+  content: '';
+  display: block;
+  position: absolute;
+  left: 0; right: 0;
+  height: 18px;
+  background: linear-gradient(to bottom, #3a2810, #251808);
+  border-top: 2px solid #4a3018;
+  box-shadow: 0 4px 16px rgba(0,0,0,.6);
+  pointer-events: none;
+}
+.shelf-wrap { position: relative; padding-bottom: 18px; }
+
+.spine {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  flex: 0 0 auto;
+  width: clamp(60px, 10vw, 105px);
+  transition: transform .2s ease, filter .2s ease;
+}
+.spine:hover { transform: translateY(-6px); filter: brightness(1.12); }
+
+.spine-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(2px 4px 8px rgba(0,0,0,.5));
+}
+.spine-vol {
+  font-size: clamp(.55rem, 1.2vw, .75rem);
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: #a09070;
+  margin-top: .3rem;
+  text-align: center;
+}
+.spine-range {
+  font-size: clamp(.45rem, .9vw, .6rem);
+  color: #6a5a40;
+  margin-top: .1rem;
+  text-align: center;
+}
+
+/* ── TOC ── */
+.toc-wrap {
+  padding: 3rem 2rem 4rem;
+  background: #f5f0e5;
+  color: #2a1e10;
+}
+.toc-intro {
+  text-align: center;
+  max-width: 520px;
+  margin: 0 auto 2.5rem;
+  font-style: italic;
+  font-size: .9rem;
+  color: #6b5c44;
+  line-height: 1.7;
+}
+.vol-heading {
+  font-size: .75rem;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: #a09070;
+  margin: 2rem 0 .75rem;
+  padding-bottom: .4rem;
+  border-bottom: 1px solid #c8b898;
+}
+.vol-section:first-child .vol-heading { margin-top: 0; }
+.toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.toc-list li a {
+  display: flex;
+  gap: .75rem;
+  align-items: baseline;
+  padding: .35rem 0;
+  text-decoration: none;
+  color: #2a1e10;
+  border-bottom: 1px solid #e8dcc8;
+  font-size: .9rem;
+  transition: color .15s;
+}
+.toc-list li a:hover { color: #6b3a1a; }
+.toc-num {
+  flex: 0 0 auto;
+  font-size: .75rem;
+  letter-spacing: .08em;
+  color: #a09070;
+  min-width: 6em;
+}
+.toc-title { color: inherit; }
+
+</style>
+</head>
+<body>
+
+<div class="masthead">
+  <p class="author">Edward Gibbon</p>
+  <h1>The History of the Decline<br>and Fall of the Roman Empire</h1>
+  <p class="dates">1776 – 1789</p>
+</div>
+
+<div class="shelf-wrap">
+  <div class="shelf">
+<a class="spine" href="#vol1" aria-label="Volume 1">
+  <svg class="spine-svg" viewBox="0 0 100 340" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#3a2808"/>
+      <stop offset="18%"  stop-color="#b89030"/>
+      <stop offset="50%"  stop-color="#e8cc60"/>
+      <stop offset="82%"  stop-color="#b89030"/>
+      <stop offset="100%" stop-color="#3a2808"/>
+    </linearGradient>
+    <linearGradient id="gd1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#3a2808"/>
+      <stop offset="35%"  stop-color="#b89030"/>
+      <stop offset="65%"  stop-color="#b89030"/>
+      <stop offset="100%" stop-color="#3a2808"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="4" y="5" width="92" height="13" fill="url(#g1)"/><line x1="4" y1="5" x2="96" y2="5" stroke="#2a1c04" stroke-width="0.9"/><line x1="4" y1="18" x2="96" y2="18" stroke="#2a1c04" stroke-width="0.9"/><path d="M 4 18 L 17 43 L 83 43 L 96 18 Z" fill="url(#gd1)"/><path d="M 4 18 L 17 43 L 83 43 L 96 18 Z" fill="none" stroke="#2a1c04" stroke-width="0.9"/><line x1="17" y1="43" x2="83" y2="43" stroke="#2a1c04" stroke-width="1.5"/><line x1="17" y1="46" x2="83" y2="46" stroke="#2a1c04" stroke-width="1.0"/><line x1="17" y1="49" x2="83" y2="49" stroke="#2a1c04" stroke-width="0.7"/><path d="M 17.0 49 L 14.0 284 L 86.0 284 L 83.0 49 Z" fill="url(#g1)"/><line x1="17.0" y1="49" x2="14.0" y2="284" stroke="#e8cc60" stroke-width="0.6" opacity="0.35"/><g stroke="#2a1c04" stroke-width="1.1" opacity="0.7"><line x1="24.3" y1="49" x2="22.0" y2="284"/><line x1="31.6" y1="49" x2="30.0" y2="284"/><line x1="38.9" y1="49" x2="38.0" y2="284"/><line x1="46.2" y1="49" x2="46.0" y2="284"/><line x1="53.5" y1="49" x2="54.0" y2="284"/><line x1="60.8" y1="49" x2="62.0" y2="284"/><line x1="68.1" y1="49" x2="70.0" y2="284"/><line x1="75.4" y1="49" x2="78.0" y2="284"/></g><path d="M 14 284 L 4 306 L 96 306 L 86 284 Z" fill="url(#gd1)"/><line x1="14" y1="284" x2="86" y2="284" stroke="#2a1c04" stroke-width="1.2"/><line x1="4"  y1="306" x2="96" y2="306" stroke="#2a1c04" stroke-width="1.2"/><path d="M 14 284 L 4 306 L 96 306 L 86 284 Z" fill="none" stroke="#2a1c04" stroke-width="0.9"/><rect x="4" y="306" width="92" height="22" fill="url(#g1)"/><line x1="4" y1="306" x2="96" y2="306" stroke="#2a1c04" stroke-width="0.8"/><line x1="4" y1="328" x2="96" y2="328" stroke="#2a1c04" stroke-width="0.8"/><rect x="4" y="306" width="92" height="22" fill="none" stroke="#2a1c04" stroke-width="0.9"/><path d="M 4 5 L 96 5 L 96 18 L 83 43 L 83 49 L 86 284 L 96 306 L 96 328 L 4 328 L 4 306 L 14 284 L 17 49 L 17 43 L 4 18 Z" fill="none" stroke="#2a1c04" stroke-width="1.4"/>
+  
+</svg>
+  <span class="spine-vol">Vol. I</span>
+  <span class="spine-range">Ch. I–XV</span>
+</a>
+<a class="spine" href="#vol2" aria-label="Volume 2">
+  <svg class="spine-svg" viewBox="0 0 100 340" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#3a2808"/>
+      <stop offset="18%"  stop-color="#b08828"/>
+      <stop offset="50%"  stop-color="#dcc058"/>
+      <stop offset="82%"  stop-color="#b08828"/>
+      <stop offset="100%" stop-color="#3a2808"/>
+    </linearGradient>
+    <linearGradient id="gd2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#3a2808"/>
+      <stop offset="35%"  stop-color="#b08828"/>
+      <stop offset="65%"  stop-color="#b08828"/>
+      <stop offset="100%" stop-color="#3a2808"/>
+    </linearGradient>
+    <clipPath id="c2"><polygon points="4,5 70,5 80,14 90,20 96,26 96,328 4,328"/></clipPath>
+  </defs>
+  <g clip-path="url(#c2)"><rect x="4" y="5" width="92" height="13" fill="url(#g2)"/><line x1="4" y1="5" x2="96" y2="5" stroke="#2a1c04" stroke-width="0.9"/><line x1="4" y1="18" x2="96" y2="18" stroke="#2a1c04" stroke-width="0.9"/><path d="M 4 18 L 17 43 L 83 43 L 96 18 Z" fill="url(#gd2)"/><path d="M 4 18 L 17 43 L 83 43 L 96 18 Z" fill="none" stroke="#2a1c04" stroke-width="0.9"/><line x1="17" y1="43" x2="83" y2="43" stroke="#2a1c04" stroke-width="1.5"/><line x1="17" y1="46" x2="83" y2="46" stroke="#2a1c04" stroke-width="1.0"/><line x1="17" y1="49" x2="83" y2="49" stroke="#2a1c04" stroke-width="0.7"/><path d="M 17.0 49 L 14.0 284 L 86.0 284 L 83.0 49 Z" fill="url(#g2)"/><line x1="17.0" y1="49" x2="14.0" y2="284" stroke="#dcc058" stroke-width="0.6" opacity="0.35"/><g stroke="#2a1c04" stroke-width="1.1" opacity="0.7"><line x1="24.3" y1="49" x2="22.0" y2="284"/><line x1="31.6" y1="49" x2="30.0" y2="284"/><line x1="38.9" y1="49" x2="38.0" y2="284"/><line x1="46.2" y1="49" x2="46.0" y2="284"/><line x1="53.5" y1="49" x2="54.0" y2="284"/><line x1="60.8" y1="49" x2="62.0" y2="284"/><line x1="68.1" y1="49" x2="70.0" y2="284"/><line x1="75.4" y1="49" x2="78.0" y2="284"/></g><path d="M 14 284 L 4 306 L 96 306 L 86 284 Z" fill="url(#gd2)"/><line x1="14" y1="284" x2="86" y2="284" stroke="#2a1c04" stroke-width="1.2"/><line x1="4"  y1="306" x2="96" y2="306" stroke="#2a1c04" stroke-width="1.2"/><path d="M 14 284 L 4 306 L 96 306 L 86 284 Z" fill="none" stroke="#2a1c04" stroke-width="0.9"/><rect x="4" y="306" width="92" height="22" fill="url(#g2)"/><line x1="4" y1="306" x2="96" y2="306" stroke="#2a1c04" stroke-width="0.8"/><line x1="4" y1="328" x2="96" y2="328" stroke="#2a1c04" stroke-width="0.8"/><rect x="4" y="306" width="92" height="22" fill="none" stroke="#2a1c04" stroke-width="0.9"/><path d="M 4 5 L 96 5 L 96 18 L 83 43 L 83 49 L 86 284 L 96 306 L 96 328 L 4 328 L 4 306 L 14 284 L 17 49 L 17 43 L 4 18 Z" fill="none" stroke="#2a1c04" stroke-width="1.4"/></g>
+  
+</svg>
+  <span class="spine-vol">Vol. II</span>
+  <span class="spine-range">Ch. XVI–XXVI</span>
+</a>
+<a class="spine" href="#vol3" aria-label="Volume 3">
+  <svg class="spine-svg" viewBox="0 0 100 340" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#382608"/>
+      <stop offset="18%"  stop-color="#9a7820"/>
+      <stop offset="50%"  stop-color="#caa840"/>
+      <stop offset="82%"  stop-color="#9a7820"/>
+      <stop offset="100%" stop-color="#382608"/>
+    </linearGradient>
+    <linearGradient id="gd3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#382608"/>
+      <stop offset="35%"  stop-color="#9a7820"/>
+      <stop offset="65%"  stop-color="#9a7820"/>
+      <stop offset="100%" stop-color="#382608"/>
+    </linearGradient>
+    <clipPath id="c3"><polygon points="4,5 54,5 60,12 67,18 70,26 74,34 78,40 83,43 83,49 86,284 96,306 96,328 4,328 4,306 14,284 17,49 17,43 4,18"/></clipPath>
+  </defs>
+  <g clip-path="url(#c3)"><rect x="4" y="5" width="92" height="13" fill="url(#g3)"/><line x1="4" y1="5" x2="96" y2="5" stroke="#241804" stroke-width="0.9"/><line x1="4" y1="18" x2="96" y2="18" stroke="#241804" stroke-width="0.9"/><path d="M 4 18 L 17 43 L 83 43 L 96 18 Z" fill="url(#gd3)"/><path d="M 4 18 L 17 43 L 83 43 L 96 18 Z" fill="none" stroke="#241804" stroke-width="0.9"/><line x1="17" y1="43" x2="83" y2="43" stroke="#241804" stroke-width="1.5"/><line x1="17" y1="46" x2="83" y2="46" stroke="#241804" stroke-width="1.0"/><line x1="17" y1="49" x2="83" y2="49" stroke="#241804" stroke-width="0.7"/><path d="M 17.0 49 L 14.0 284 L 86.0 284 L 83.0 49 Z" fill="url(#g3)"/><line x1="17.0" y1="49" x2="14.0" y2="284" stroke="#caa840" stroke-width="0.6" opacity="0.35"/><g stroke="#241804" stroke-width="1.1" opacity="0.7"><line x1="24.3" y1="49" x2="22.0" y2="284"/><line x1="31.6" y1="49" x2="30.0" y2="284"/><line x1="38.9" y1="49" x2="38.0" y2="284"/><line x1="46.2" y1="49" x2="46.0" y2="284"/><line x1="53.5" y1="49" x2="54.0" y2="284"/><line x1="60.8" y1="49" x2="62.0" y2="284"/><line x1="68.1" y1="49" x2="70.0" y2="284"/><line x1="75.4" y1="49" x2="78.0" y2="284"/></g><path d="M 14 284 L 4 306 L 96 306 L 86 284 Z" fill="url(#gd3)"/><line x1="14" y1="284" x2="86" y2="284" stroke="#241804" stroke-width="1.2"/><line x1="4"  y1="306" x2="96" y2="306" stroke="#241804" stroke-width="1.2"/><path d="M 14 284 L 4 306 L 96 306 L 86 284 Z" fill="none" stroke="#241804" stroke-width="0.9"/><rect x="4" y="306" width="92" height="22" fill="url(#g3)"/><line x1="4" y1="306" x2="96" y2="306" stroke="#241804" stroke-width="0.8"/><line x1="4" y1="328" x2="96" y2="328" stroke="#241804" stroke-width="0.8"/><rect x="4" y="306" width="92" height="22" fill="none" stroke="#241804" stroke-width="0.9"/><path d="M 4 5 L 96 5 L 96 18 L 83 43 L 83 49 L 86 284 L 96 306 L 96 328 L 4 328 L 4 306 L 14 284 L 17 49 L 17 43 L 4 18 Z" fill="none" stroke="#241804" stroke-width="1.4"/></g>
+  <path d="M 63 54 L 67 98 L 62 152 L 65 202 L 63 248" stroke="#241804" stroke-width="1.5" fill="none" opacity="0.75"/>
+</svg>
+  <span class="spine-vol">Vol. III</span>
+  <span class="spine-range">Ch. XXVII–XXXVIII</span>
+</a>
+<a class="spine" href="#vol4" aria-label="Volume 4">
+  <svg class="spine-svg" viewBox="0 0 100 340" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#302008"/>
+      <stop offset="18%"  stop-color="#886818"/>
+      <stop offset="50%"  stop-color="#b89030"/>
+      <stop offset="82%"  stop-color="#886818"/>
+      <stop offset="100%" stop-color="#302008"/>
+    </linearGradient>
+    <linearGradient id="gd4" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#302008"/>
+      <stop offset="35%"  stop-color="#886818"/>
+      <stop offset="65%"  stop-color="#886818"/>
+      <stop offset="100%" stop-color="#302008"/>
+    </linearGradient>
+    <clipPath id="c4"><polygon points="0,340 0,60 20,52 30,62 42,50 53,60 63,48 73,58 80,51 96,57 96,340"/></clipPath>
+  </defs>
+  <g clip-path="url(#c4)"><path d="M 17.0 49 L 14.0 284 L 86.0 284 L 83.0 49 Z" fill="url(#g4)"/><line x1="17.0" y1="49" x2="14.0" y2="284" stroke="#b89030" stroke-width="0.6" opacity="0.35"/><g stroke="#201404" stroke-width="1.1" opacity="0.7"><line x1="24.3" y1="49" x2="22.0" y2="284"/><line x1="31.6" y1="49" x2="30.0" y2="284"/><line x1="38.9" y1="49" x2="38.0" y2="284"/><line x1="46.2" y1="49" x2="46.0" y2="284"/><line x1="53.5" y1="49" x2="54.0" y2="284"/><line x1="60.8" y1="49" x2="62.0" y2="284"/><line x1="68.1" y1="49" x2="70.0" y2="284"/><line x1="75.4" y1="49" x2="78.0" y2="284"/></g><path d="M 14 284 L 4 306 L 96 306 L 86 284 Z" fill="url(#gd4)"/><line x1="14" y1="284" x2="86" y2="284" stroke="#201404" stroke-width="1.2"/><line x1="4"  y1="306" x2="96" y2="306" stroke="#201404" stroke-width="1.2"/><path d="M 14 284 L 4 306 L 96 306 L 86 284 Z" fill="none" stroke="#201404" stroke-width="0.9"/><rect x="4" y="306" width="92" height="22" fill="url(#g4)"/><line x1="4" y1="306" x2="96" y2="306" stroke="#201404" stroke-width="0.8"/><line x1="4" y1="328" x2="96" y2="328" stroke="#201404" stroke-width="0.8"/><rect x="4" y="306" width="92" height="22" fill="none" stroke="#201404" stroke-width="0.9"/></g>
+  <path d="M 17 58 L 14 284 L 86 284 L 83 58" fill="none" stroke="#201404" stroke-width="1.2" clip-path="url(#c4)"/><path d="M 33 68 L 36 118 L 31 172" stroke="#201404" stroke-width="1.3" fill="none" opacity="0.65"/><path d="M 63 58 L 66 110 L 62 162 L 65 210" stroke="#201404" stroke-width="1.0" fill="none" opacity="0.55"/>
+</svg>
+  <span class="spine-vol">Vol. IV</span>
+  <span class="spine-range">Ch. XXXIX–XLVIII</span>
+</a>
+<a class="spine" href="#vol5" aria-label="Volume 5">
+  <svg class="spine-svg" viewBox="0 0 100 340" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="g5" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#281a04"/>
+      <stop offset="18%"  stop-color="#705810"/>
+      <stop offset="50%"  stop-color="#9a7820"/>
+      <stop offset="82%"  stop-color="#705810"/>
+      <stop offset="100%" stop-color="#281a04"/>
+    </linearGradient>
+    <linearGradient id="gd5" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#281a04"/>
+      <stop offset="35%"  stop-color="#705810"/>
+      <stop offset="65%"  stop-color="#705810"/>
+      <stop offset="100%" stop-color="#281a04"/>
+    </linearGradient>
+    <clipPath id="c5"><polygon points="0,340 0,158 18,148 28,158 40,144 54,156 66,142 78,153 86,145 96,152 96,340"/></clipPath>
+  </defs>
+  <g clip-path="url(#c5)"><path d="M 17.0 49 L 14.0 284 L 86.0 284 L 83.0 49 Z" fill="url(#g5)"/><line x1="17.0" y1="49" x2="14.0" y2="284" stroke="#9a7820" stroke-width="0.6" opacity="0.35"/><g stroke="#180e00" stroke-width="1.1" opacity="0.7"><line x1="24.3" y1="49" x2="22.0" y2="284"/><line x1="31.6" y1="49" x2="30.0" y2="284"/><line x1="38.9" y1="49" x2="38.0" y2="284"/><line x1="46.2" y1="49" x2="46.0" y2="284"/><line x1="53.5" y1="49" x2="54.0" y2="284"/><line x1="60.8" y1="49" x2="62.0" y2="284"/><line x1="68.1" y1="49" x2="70.0" y2="284"/><line x1="75.4" y1="49" x2="78.0" y2="284"/></g><path d="M 14 284 L 4 306 L 96 306 L 86 284 Z" fill="url(#gd5)"/><line x1="14" y1="284" x2="86" y2="284" stroke="#180e00" stroke-width="1.2"/><line x1="4"  y1="306" x2="96" y2="306" stroke="#180e00" stroke-width="1.2"/><path d="M 14 284 L 4 306 L 96 306 L 86 284 Z" fill="none" stroke="#180e00" stroke-width="0.9"/><rect x="4" y="306" width="92" height="22" fill="url(#g5)"/><line x1="4" y1="306" x2="96" y2="306" stroke="#180e00" stroke-width="0.8"/><line x1="4" y1="328" x2="96" y2="328" stroke="#180e00" stroke-width="0.8"/><rect x="4" y="306" width="92" height="22" fill="none" stroke="#180e00" stroke-width="0.9"/></g>
+  <path d="M 15.5 155 L 14 284 M 84.5 155 L 86 284" fill="none" stroke="#180e00" stroke-width="1.2" clip-path="url(#c5)"/><g opacity="0.8"><rect x="4"  y="330" width="14" height="5" rx="1" fill="url(#gd5)" transform="rotate(-10,11,332)"/><rect x="20" y="333" width="10" height="4" rx="1" fill="url(#gd5)" transform="rotate(6,25,335)"/><rect x="73" y="331" width="15" height="5" rx="1" fill="url(#gd5)" transform="rotate(-4,80,333)"/><rect x="86" y="334" width="7"  height="3" rx="1" fill="url(#gd5)" transform="rotate(10,89,335)"/><rect x="44" y="335" width="8"  height="3" rx="1" fill="url(#gd5)" transform="rotate(-2,48,336)"/></g>
+</svg>
+  <span class="spine-vol">Vol. V</span>
+  <span class="spine-range">Ch. XLIX–LVIII</span>
+</a>
+<a class="spine" href="#vol6" aria-label="Volume 6">
+  <svg class="spine-svg" viewBox="0 0 100 340" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="g6" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#201404"/>
+      <stop offset="18%"  stop-color="#584410"/>
+      <stop offset="50%"  stop-color="#7a6018"/>
+      <stop offset="82%"  stop-color="#584410"/>
+      <stop offset="100%" stop-color="#201404"/>
+    </linearGradient>
+    <linearGradient id="gd6" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#201404"/>
+      <stop offset="35%"  stop-color="#584410"/>
+      <stop offset="65%"  stop-color="#584410"/>
+      <stop offset="100%" stop-color="#201404"/>
+    </linearGradient>
+    <clipPath id="c6"><polygon points="0,340 0,268 18,258 28,267 40,254 53,264 66,250 76,261 84,253 96,260 96,340"/></clipPath>
+  </defs>
+  <g clip-path="url(#c6)"><path d="M 14.4 250 L 14.0 284 L 86.0 284 L 85.6 250 Z" fill="url(#g6)"/><line x1="14.4" y1="250" x2="14.0" y2="284" stroke="#7a6018" stroke-width="0.6" opacity="0.35"/><g stroke="#100800" stroke-width="1.1" opacity="0.7"><line x1="22.3" y1="250" x2="22.0" y2="284"/><line x1="30.2" y1="250" x2="30.0" y2="284"/><line x1="38.1" y1="250" x2="38.0" y2="284"/><line x1="46.0" y1="250" x2="46.0" y2="284"/><line x1="53.9" y1="250" x2="54.0" y2="284"/><line x1="61.8" y1="250" x2="62.0" y2="284"/><line x1="69.7" y1="250" x2="70.0" y2="284"/><line x1="77.6" y1="250" x2="78.0" y2="284"/></g><path d="M 14 284 L 4 306 L 96 306 L 86 284 Z" fill="url(#gd6)"/><line x1="14" y1="284" x2="86" y2="284" stroke="#100800" stroke-width="1.2"/><line x1="4"  y1="306" x2="96" y2="306" stroke="#100800" stroke-width="1.2"/><path d="M 14 284 L 4 306 L 96 306 L 86 284 Z" fill="none" stroke="#100800" stroke-width="0.9"/><rect x="4" y="306" width="92" height="22" fill="url(#g6)"/><line x1="4" y1="306" x2="96" y2="306" stroke="#100800" stroke-width="0.8"/><line x1="4" y1="328" x2="96" y2="328" stroke="#100800" stroke-width="0.8"/><rect x="4" y="306" width="92" height="22" fill="none" stroke="#100800" stroke-width="0.9"/></g>
+  <path d="M 15.5 264 L 14 284 M 84.5 264 L 86 284" fill="none" stroke="#100800" stroke-width="1.2" clip-path="url(#c6)"/><g opacity="0.85"><rect x="0"  y="325" width="18" height="7" rx="1" fill="url(#gd6)" transform="rotate(-14,9,328)"/><rect x="20" y="330" width="13" height="5" rx="1" fill="url(#gd6)" transform="rotate(7,26,332)"/><rect x="36" y="333" width="9"  height="4" rx="1" fill="url(#gd6)" transform="rotate(-4,40,335)"/><rect x="56" y="326" width="20" height="6" rx="1" fill="url(#gd6)" transform="rotate(9,66,329)"/><rect x="79" y="332" width="12" height="4" rx="1" fill="url(#gd6)" transform="rotate(-7,85,334)"/><rect x="8"  y="335" width="6"  height="3" rx="1" fill="url(#gd6)"/><rect x="66" y="336" width="5"  height="3" rx="1" fill="url(#gd6)" transform="rotate(14,68,337)"/><rect x="44" y="337" width="7"  height="3" rx="1" fill="url(#gd6)" transform="rotate(-6,47,338)"/></g>
+</svg>
+  <span class="spine-vol">Vol. VI</span>
+  <span class="spine-range">Ch. LIX–LXXI</span>
+</a>
+  </div>
+</div>
+
+<div class="toc-wrap">
+  <p class="toc-intro">
+    Six volumes tracing the Roman Empire from its zenith under the Antonines
+    to the fall of Constantinople in 1453.
+  </p>
+<section class="vol-section" id="vol1">
+  <h2 class="vol-heading">Volume I</h2>
+  <ol class="toc-list">
+<li><a href="chapters/chapter-01.html"><span class="toc-num">Chapter I</span><span class="toc-title">Chapter I: The Extent Of The Empire In The Age Of The Antonines</span></a></li>
+<li><a href="chapters/chapter-02.html"><span class="toc-num">Chapter II</span><span class="toc-title">Chapter II: The Internal Prosperity In The Age Of The Antonines</span></a></li>
+<li><a href="chapters/chapter-03.html"><span class="toc-num">Chapter III</span><span class="toc-title">Chapter III: The Constitution In The Age Of The Antonines</span></a></li>
+<li><a href="chapters/chapter-04.html"><span class="toc-num">Chapter IV</span><span class="toc-title">Chapter IV: The Cruelty, Follies And Murder Of Commodus</span></a></li>
+<li><a href="chapters/chapter-05.html"><span class="toc-num">Chapter V</span><span class="toc-title">Chapter V: Sale Of The Empire To Didius Julianus</span></a></li>
+<li><a href="chapters/chapter-06.html"><span class="toc-num">Chapter VI</span><span class="toc-title">Chapter VI: Death Of Severus, Tyranny Of Caracalla, Usurpation Of Marcinus</span></a></li>
+<li><a href="chapters/chapter-07.html"><span class="toc-num">Chapter VII</span><span class="toc-title">Chapter VII: Tyranny Of Maximin, Rebellion, Civil Wars, Death Of Maximin</span></a></li>
+<li><a href="chapters/chapter-08.html"><span class="toc-num">Chapter VIII</span><span class="toc-title">Chapter VIII: State Of Persia And Restoration Of The Monarchy</span></a></li>
+<li><a href="chapters/chapter-09.html"><span class="toc-num">Chapter IX</span><span class="toc-title">Chapter IX: State Of Germany Until The Barbarians</span></a></li>
+<li><a href="chapters/chapter-10.html"><span class="toc-num">Chapter X</span><span class="toc-title">Chapter X: Emperors Decius, Gallus, Æmilianus, Valerian And Gallienus</span></a></li>
+<li><a href="chapters/chapter-11.html"><span class="toc-num">Chapter XI</span><span class="toc-title">Chapter XI: Reign Of Claudius, Defeat Of The Goths</span></a></li>
+<li><a href="chapters/chapter-12.html"><span class="toc-num">Chapter XII</span><span class="toc-title">Chapter XII: Reigns Of Tacitus, Probus, Carus And His Sons</span></a></li>
+<li><a href="chapters/chapter-13.html"><span class="toc-num">Chapter XIII</span><span class="toc-title">Chapter XIII: Reign Of Diocletian And His Three Associates</span></a></li>
+<li><a href="chapters/chapter-14.html"><span class="toc-num">Chapter XIV</span><span class="toc-title">Chapter XIV: Six Emperors At The Same Time, Reunion Of The Empire</span></a></li>
+<li><a href="chapters/chapter-15.html"><span class="toc-num">Chapter XV</span><span class="toc-title">Chapter XV: Progress Of The Christian Religion</span></a></li>
+  </ol>
+</section>
+<section class="vol-section" id="vol2">
+  <h2 class="vol-heading">Volume II</h2>
+  <ol class="toc-list">
+<li><a href="chapters/chapter-16.html"><span class="toc-num">Chapter XVI</span><span class="toc-title">Chapter XVI: Conduct Towards The Christians, From Nero To Constantine</span></a></li>
+<li><a href="chapters/chapter-17.html"><span class="toc-num">Chapter XVII</span><span class="toc-title">Chapter XVII: Foundation Of Constantinople</span></a></li>
+<li><a href="chapters/chapter-18.html"><span class="toc-num">Chapter XVIII</span><span class="toc-title">Chapter XVIII: Character Of Constantine And His Sons</span></a></li>
+<li><a href="chapters/chapter-19.html"><span class="toc-num">Chapter XIX</span><span class="toc-title">Chapter XIX: Constantius Sole Emperor</span></a></li>
+<li><a href="chapters/chapter-20.html"><span class="toc-num">Chapter XX</span><span class="toc-title">Chapter XX: Conversion Of Constantine</span></a></li>
+<li><a href="chapters/chapter-21.html"><span class="toc-num">Chapter XXI</span><span class="toc-title">Chapter XXI: Persecution Of Heresy, State Of The Church</span></a></li>
+<li><a href="chapters/chapter-22.html"><span class="toc-num">Chapter XXII</span><span class="toc-title">Chapter XXII: Julian Declared Emperor</span></a></li>
+<li><a href="chapters/chapter-23.html"><span class="toc-num">Chapter XXIII</span><span class="toc-title">Chapter XXIII: Reign Of Julian</span></a></li>
+<li><a href="chapters/chapter-24.html"><span class="toc-num">Chapter XXIV</span><span class="toc-title">Chapter XXIV: The Retreat And Death Of Julian</span></a></li>
+<li><a href="chapters/chapter-25.html"><span class="toc-num">Chapter XXV</span><span class="toc-title">Chapter XXV: Reigns Of Jovian And Valentinian, Division Of The Empire</span></a></li>
+<li><a href="chapters/chapter-26.html"><span class="toc-num">Chapter XXVI</span><span class="toc-title">Chapter XXVI: Progress of The Huns</span></a></li>
+  </ol>
+</section>
+<section class="vol-section" id="vol3">
+  <h2 class="vol-heading">Volume III</h2>
+  <ol class="toc-list">
+<li><a href="chapters/chapter-27.html"><span class="toc-num">Chapter XXVII</span><span class="toc-title">Chapter XXVII: Civil Wars, Reign Of Theodosius</span></a></li>
+<li><a href="chapters/chapter-28.html"><span class="toc-num">Chapter XXVIII</span><span class="toc-title">Chapter XXVIII: Destruction Of Paganism</span></a></li>
+<li><a href="chapters/chapter-29.html"><span class="toc-num">Chapter XXIX</span><span class="toc-title">Chapter XXIX: Division Of Roman Empire Between Sons Of Theodosius</span></a></li>
+<li><a href="chapters/chapter-30.html"><span class="toc-num">Chapter XXX</span><span class="toc-title">Chapter XXX: Revolt Of The Goths</span></a></li>
+<li><a href="chapters/chapter-31.html"><span class="toc-num">Chapter XXXI</span><span class="toc-title">Chapter XXXI: Invasion Of Italy, Occupation Of Territories By Barbarians</span></a></li>
+<li><a href="chapters/chapter-32.html"><span class="toc-num">Chapter XXXII</span><span class="toc-title">Chapter XXXII: Emperors Arcadius, Eutropius, Theodosius II</span></a></li>
+<li><a href="chapters/chapter-33.html"><span class="toc-num">Chapter XXXIII</span><span class="toc-title">Chapter XXXIII: Conquest Of Africa By The Vandals</span></a></li>
+<li><a href="chapters/chapter-34.html"><span class="toc-num">Chapter XXXIV</span><span class="toc-title">Chapter XXXIV: Attila</span></a></li>
+<li><a href="chapters/chapter-35.html"><span class="toc-num">Chapter XXXV</span><span class="toc-title">Chapter XXXV: Invasion By Attila</span></a></li>
+<li><a href="chapters/chapter-36.html"><span class="toc-num">Chapter XXXVI</span><span class="toc-title">Chapter XXXVI: Total Extinction Of The Western Empire</span></a></li>
+<li><a href="chapters/chapter-37.html"><span class="toc-num">Chapter XXXVII</span><span class="toc-title">Chapter XXXVII: Conversion Of The Barbarians To Christianity</span></a></li>
+<li><a href="chapters/chapter-38.html"><span class="toc-num">Chapter XXXVIII</span><span class="toc-title">Chapter XXXVIII: Reign Of Clovis</span></a></li>
+  </ol>
+</section>
+<section class="vol-section" id="vol4">
+  <h2 class="vol-heading">Volume IV</h2>
+  <ol class="toc-list">
+<li><a href="chapters/chapter-39.html"><span class="toc-num">Chapter XXXIX</span><span class="toc-title">Chapter XXXIX: Gothic Kingdom Of Italy</span></a></li>
+<li><a href="chapters/chapter-40.html"><span class="toc-num">Chapter XL</span><span class="toc-title">Chapter XL: Reign Of Justinian</span></a></li>
+<li><a href="chapters/chapter-41.html"><span class="toc-num">Chapter XLI</span><span class="toc-title">Chapter XLI: Conquests Of Justinian, Character Of Balisarius</span></a></li>
+<li><a href="chapters/chapter-42.html"><span class="toc-num">Chapter XLII</span><span class="toc-title">Chapter XLII: State Of The Barbaric World</span></a></li>
+<li><a href="chapters/chapter-43.html"><span class="toc-num">Chapter XLIII</span><span class="toc-title">Chapter XLIII: Last Victory And Death Of Belisarius, Death Of Justinian</span></a></li>
+<li><a href="chapters/chapter-44.html"><span class="toc-num">Chapter XLIV</span><span class="toc-title">Chapter XLIV: Idea Of The Roman Jurisprudence</span></a></li>
+<li><a href="chapters/chapter-45.html"><span class="toc-num">Chapter XLV</span><span class="toc-title">Chapter XLV: State Of Italy Under The Lombards</span></a></li>
+<li><a href="chapters/chapter-46.html"><span class="toc-num">Chapter XLVI</span><span class="toc-title">Chapter XLVI: Troubles In Persia</span></a></li>
+<li><a href="chapters/chapter-47.html"><span class="toc-num">Chapter XLVII</span><span class="toc-title">Chapter XLVII: Ecclesiastical Discord</span></a></li>
+<li><a href="chapters/chapter-48.html"><span class="toc-num">Chapter XLVIII</span><span class="toc-title">Chapter XLVIII: Succession And Characters Of The Greek Emperors</span></a></li>
+  </ol>
+</section>
+<section class="vol-section" id="vol5">
+  <h2 class="vol-heading">Volume V</h2>
+  <ol class="toc-list">
+<li><a href="chapters/chapter-49.html"><span class="toc-num">Chapter XLIX</span><span class="toc-title">Chapter XLIX: Conquest Of Italy By The Franks</span></a></li>
+<li><a href="chapters/chapter-50.html"><span class="toc-num">Chapter L</span><span class="toc-title">Chapter L: Description Of Arabia And Its Inhabitants</span></a></li>
+<li><a href="chapters/chapter-51.html"><span class="toc-num">Chapter LI</span><span class="toc-title">Chapter LI: Conquests By The Arabs</span></a></li>
+<li><a href="chapters/chapter-52.html"><span class="toc-num">Chapter LII</span><span class="toc-title">Chapter LII: More Conquests By The Arabs</span></a></li>
+<li><a href="chapters/chapter-53.html"><span class="toc-num">Chapter LIII</span><span class="toc-title">Chapter LIII: Fate Of The Eastern Empire</span></a></li>
+<li><a href="chapters/chapter-54.html"><span class="toc-num">Chapter LIV</span><span class="toc-title">Chapter LIV: Origin And Doctrine Of The Paulicians</span></a></li>
+<li><a href="chapters/chapter-55.html"><span class="toc-num">Chapter LV</span><span class="toc-title">Chapter LV: The Bulgarians, The Hungarians And The Russians</span></a></li>
+<li><a href="chapters/chapter-56.html"><span class="toc-num">Chapter LVI</span><span class="toc-title">Chapter LVI: The Saracens, The Franks And The Normans</span></a></li>
+<li><a href="chapters/chapter-57.html"><span class="toc-num">Chapter LVII</span><span class="toc-title">Chapter LVII: The Turks</span></a></li>
+<li><a href="chapters/chapter-58.html"><span class="toc-num">Chapter LVIII</span><span class="toc-title">Chapter LVIII: The First Crusade</span></a></li>
+  </ol>
+</section>
+<section class="vol-section" id="vol6">
+  <h2 class="vol-heading">Volume VI</h2>
+  <ol class="toc-list">
+<li><a href="chapters/chapter-59.html"><span class="toc-num">Chapter LIX</span><span class="toc-title">Chapter LIX: The Crusades</span></a></li>
+<li><a href="chapters/chapter-60.html"><span class="toc-num">Chapter LX</span><span class="toc-title">Chapter LX: The Fourth Crusade</span></a></li>
+<li><a href="chapters/chapter-61.html"><span class="toc-num">Chapter LXI</span><span class="toc-title">Chapter LXI: Partition Of The Empire By The French And Venetians</span></a></li>
+<li><a href="chapters/chapter-62.html"><span class="toc-num">Chapter LXII</span><span class="toc-title">Chapter LXII: Greek Emperors Of Nice And Constantinople</span></a></li>
+<li><a href="chapters/chapter-63.html"><span class="toc-num">Chapter LXIII</span><span class="toc-title">Chapter LXIII: Civil Wars And The Ruin Of The Greek Empire</span></a></li>
+<li><a href="chapters/chapter-64.html"><span class="toc-num">Chapter LXIV</span><span class="toc-title">Chapter LXIV: Moguls, Ottoman Turks</span></a></li>
+<li><a href="chapters/chapter-65.html"><span class="toc-num">Chapter LXV</span><span class="toc-title">Chapter LXV: Elevation Of Timour Or Tamerlane, And His Death</span></a></li>
+<li><a href="chapters/chapter-66.html"><span class="toc-num">Chapter LXVI</span><span class="toc-title">Chapter LXVI: Union Of The Greek And Latin Churches</span></a></li>
+<li><a href="chapters/chapter-67.html"><span class="toc-num">Chapter LXVII</span><span class="toc-title">Chapter LXVII: Schism Of The Greeks And Latins</span></a></li>
+<li><a href="chapters/chapter-68.html"><span class="toc-num">Chapter LXVIII</span><span class="toc-title">Chapter LXVIII: Reign Of Mahomet The Second, Extinction Of Eastern Empire</span></a></li>
+<li><a href="chapters/chapter-69.html"><span class="toc-num">Chapter LXIX</span><span class="toc-title">Chapter LXIX: State Of Rome From The Twelfth Century</span></a></li>
+<li><a href="chapters/chapter-70.html"><span class="toc-num">Chapter LXX</span><span class="toc-title">Chapter LXX: Final Settlement Of The Ecclesiastical State</span></a></li>
+<li><a href="chapters/chapter-71.html"><span class="toc-num">Chapter LXXI</span><span class="toc-title">Chapter LXXI: Prospect Of The Ruins Of Rome In The Fifteenth Century</span></a></li>
+  </ol>
+</section>
+</div>
+
+</body>
+</html>
